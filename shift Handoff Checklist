@@ -1,4 +1,5 @@
 # Shift Handoff Checklist
-- [ ] Verify FRZ-01 and FRZ-02 readings
+- [x] Verify FRZ-01 and FRZ-02 readings
 - [ ] Review CLR-02 check flag with incoming lead
 - [ ] Record any open tickets before sign-off
+Follow up on CLR-02 sensor calibration.
