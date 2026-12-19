@@ -1,0 +1,5 @@
+unit_id,location, temp_c,status,shift
+FRZ-01,North Bay,-18.5,OK,Morning
+FRZ-02,North Bay,-17.8,OK,Morning
+CLR-01,South Dock,4.2,OK,Morning
+CLR-12,South Dock,6.9,Check,,Afternoon
